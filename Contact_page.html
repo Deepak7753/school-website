@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>संपर्क करें - R.N. Public Junior High School</title>
+  <link rel="stylesheet" href="css/contact_style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<section class="header">
+  <nav>
+    <a href="index.html"><img src="image/logo.jpg" id="logo-img" style="border-radius:50%;"></a>
+    <div class="nav-links" id="navLinks">
+      <span class="icon" onclick="hidemenu()">&#10005;</span>
+      <ul>
+        <li><a href="index.html">होम</a></li>
+        <li><a href="Admission_page.html">प्रवेश</a></li>
+        <li><a href="index.html#course_call">कक्षाएँ</a></li>
+        <li><a href="fees_page.html">शुल्क</a></li>
+        <li><a href="Contact_page.html">संपर्क</a></li>
+      </ul>
+    </div>
+    <span class="icon" onclick="showmenu()">&#9776;</span>
+  </nav>
+
+  <div class="wrapper">
+    <div class="r_form_wrap">
+      <div class="title"><p>संपर्क करें</p></div>
+
+      <!-- Contact Info -->
+      <div style="background:#fff3f3; border-radius:10px; padding:20px; margin-bottom:20px; text-align:center; border-left:5px solid #c8000a;">
+        <h3 style="color:#c8000a; margin-bottom:10px;">R.N. Public Junior High School</h3>
+        <p><i class="fa fa-map-marker" style="color:#c8000a;"></i> मधनपुरवाँ, नौसागर, क्षेत्र-धानी, जनपद - महाराजगंज</p>
+        <p><i class="fa fa-phone" style="color:#c8000a;"></i> <strong>9956748804</strong></p>
+        <p><i class="fa fa-user" style="color:#c8000a;"></i> प्रधानाचार्य: श्री चन्द्रशेखर गुप्ता (एम.ए., बी.एड)</p>
+      </div>
+
+      <div class="r_form">
+        <form method="post" onsubmit="sendmail(); reset(); return false;">
+          <div class="input_wrap">
+            <label>आपका नाम</label>
+            <div class="input_item">
+              <i class="fa fa-user" id="icon"></i>
+              <input type="text" class="input" placeholder="नाम दर्ज करें" required>
+            </div>
+          </div>
+          <div class="input_wrap">
+            <label>मोबाइल नंबर</label>
+            <div class="input_item">
+              <i class="fa fa-phone" id="icon"></i>
+              <input type="number" class="input" placeholder="मोबाइल नंबर" required>
+            </div>
+          </div>
+          <div class="input_wrap">
+            <label>संदेश</label>
+            <div class="input_item">
+              <i class="fa fa-commenting" id="icon"></i>
+              <textarea class="mess" placeholder="अपना संदेश लिखें..."></textarea>
+            </div>
+          </div>
+          <input type="submit" class="button" value="संदेश भेजें">
+          <div></div>
+          <input type="reset" class="clear_ad" value="साफ करें">
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="none_div"></div>
+<script>
+function sendmail(){ alert("आपका संदेश सफलतापूर्वक भेजा गया! - Team R.N. Public School"); }
+var navLinks = document.getElementById("navLinks");
+function showmenu(){ navLinks.style.right="0"; }
+function hidemenu(){ navLinks.style.right="-200px"; }
+</script>
+</body>
+</html>
